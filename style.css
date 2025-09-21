@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Abel&family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inconsolata:wght@200..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Monsieur+La+Doulaise&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    background-color: rgb(0, 0, 0);
+    padding: 0 12%;
+    color: white;
+}
+
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:  10px 30px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    transition: 0.5s;
+}
+
+.menu a:hover {
+    color: rgb(211, 198, 198);
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    transition: 0.5s;
+    cursor: pointer;
+    color: black;
+}
+
+.btn :hover {
+    color: rgb(211, 198, 198);
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin: 20px 0;
+}
+
+.home h4 {
+    font-family: "Monsieur La Doulaise", sans-serif;
+    font-size: 5rem;
+    color: antiquewhite;
+}
+
+.home h1 {
+    font-size: 5rem;
+    color: bisque;
+    line-height: 72px;
+}
+
+.images {
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.images img {
+    width: 20%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 0.8rem;
+    transition: 0.5s;
+}
+
+.images img:hover{
+    width: 30%;
+    cursor: pointer;
+}
+
+.pied {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.pied p {
+    color: bisque;
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: "Monsieur La Doulaise", sans-serif;
+    margin-left: 8px;
+}
+
+.pied p img {
+    margin-right: 10px;
+    width: 30px;
+    height: auto;
+    vertical-align: middle;
+}
+
